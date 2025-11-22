@@ -1,0 +1,9 @@
+streamlit
+blinker
+numpy
+pandas
+pillow
+requests
+tornado
+toml
+
